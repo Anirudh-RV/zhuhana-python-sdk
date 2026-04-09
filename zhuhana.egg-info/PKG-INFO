@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: zhuhana
+Version: 0.1.3
+Summary: The client python SDK for the Zhuhana platform
+Author: Zhuhana
+Author-email: admin@zhuhana.com
+License: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+Requires-Dist: requests
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# Zhuhana-algo-trading-sdk
+
+Python-based Algorithmic Trading SDK powered by Zhuhana
